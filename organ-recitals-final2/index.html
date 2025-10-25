@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Saturday Organ Recitals — Michaelmas Term 2025</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Saturday Organ Recitals</h1>
+      <p class="term">Michaelmas Term 2025</p>
+      <nav class="nav">
+        <a href="#next">Next Recital</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="banner"><img src="poster.png" alt="Top poster" id="hero-img"></div>
+
+    <section id="next" class="next-section">
+      <h2>Next Recital</h2>
+      <div id="next-recital" class="card next-card" aria-live="polite"></div>
+    </section>
+
+    <section id="schedule" class="schedule">
+      <h2>Schedule</h2>
+      <p class="muted">Upcoming recitals are listed first. Click 'Read bio' to expand biographies.</p>
+      <div id="recital-list" class="recital-list"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About the series</h2>
+      <p>The Saturday lunchtime organ recital series at Queens' College Chapel features a mix of international soloists and inspiring student performers. Performances begin at <strong>1:15pm</strong>. All are welcome.</p>
+      <h3>Location</h3>
+      <p>Queens' College Chapel, Silver Street, Cambridge</p>
+      <div class="map-wrap"><iframe id="map-iframe" src="https://www.google.com/maps?q=Queens' College Chapel Cambridge&output=embed" loading="lazy"></iframe></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+        <label>Name: <input type="text" name="name" required></label>
+        <label>Email: <input type="email" name="email" required></label>
+        <label>Message: <textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+
+    <div style="text-align:center; margin-top:2rem;">
+      <img src="poster_bottom.png" alt="Bottom poster" id="bottom-poster">
+      <p class="caption">Organ Recitals Michaelmas Term 2025 — Full poster</p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Queens' College — Saturday Lunchtime Organ Recitals</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
